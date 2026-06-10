@@ -1,15 +1,16 @@
-# Contribution [#]: [Issue Title]
+# Contribution [1]: [Create visual diagrams for documentation]
 
-**Contribution Number:** [1 / 2 / 3]  
-**Student:** [Your Name]  
-**Issue:** [GitHub issue link]  
-**Status:** [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
+**Contribution Number:** [1] 
+**Student:** Adhip Rijal 
+**Issue:** https://github.com/Digital-Life-Repository-Standard/DLRS/issues/5  
+**Status:** Phase I Complete
 
 ---
 
 ## Why I Chose This Issue
-
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
+---
+This issue interests me because it combines technical understanding with clear communication. As someone studying computer science and mathematics, I enjoy breaking down complex systems into forms that are easier for others to understand. The DLRS architecture involves concepts such as data flow, consent management, privacy boundaries, and repository organization, and creating visual diagrams for these areas would allow me to contribute meaningful documentation that benefits both new and existing contributors. I also appreciate that the issue has clearly defined deliverables and a direct impact on project accessibility and maintainability. 
+This work aligns well with my current skills while also giving me an opportunity to learn more about system design documentation and privacy-focused architectures. I have experience reading codebases and technical documentation, and I am interested in improving my ability to communicate technical concepts through diagrams and visual representations. Through this project, I hope to gain a deeper understanding of the DLRS architecture, learn best practices for creating maintainable Mermaid diagrams, and improve my ability to document complex software systems in a way that is accessible to a broad audience of contributors.
 
 ---
 
@@ -17,19 +18,24 @@
 
 ### Problem Description
 
-[In your own words, what's broken or missing?]
+The DLRS project currently lacks a comprehensive set of visual diagrams that explain the repository structure, data flows, consent and withdrawal processes, and privacy architecture. While contributors can learn these concepts by reading documentation and source code, there are no centralized visual references that make the system easier to understand at a glance. This creates a higher barrier to entry for new contributors and makes it more difficult to communicate how different components of the project interact.
 
 ### Expected Behavior
 
-[What should happen?]
+The project should include a set of clear, maintainable diagrams that visually document key DLRS concepts and workflows. These diagrams should be stored in the docs/diagrams/ directory, preferably using Mermaid format, and linked from the appropriate documentation pages. Contributors should be able to quickly understand the repository organization, data processing lifecycle, consent management workflow, and privacy boundaries without needing to infer these relationships solely from code and text documentation.
 
 ### Current Behavior
 
-[What actually happens?]
+The relevant architectural information is either distributed across documentation and source files or must be inferred from the repository structure. There are no standardized diagrams covering the required topics, making it more challenging for contributors to understand system design, data movement, and privacy protections.
 
 ### Affected Components
 
-[Which parts of the codebase are involved?]
+- docs/ documentation and contributor-facing materials
+- Repository structure documentation (including directories such as humans/, schemas/, tools/, and key files like manifest.json and public_profile.json)
+- Data flow documentation for Raw, Derived, Runtime, Index, and Audit layers
+- Consent collection, withdrawal, and takedown process documentation
+- Public registry and privacy boundary documentation
+- README.md or other relevant documentation pages that should link to the new diagrams
 
 ---
 
