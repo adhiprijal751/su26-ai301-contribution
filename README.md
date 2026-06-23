@@ -3,7 +3,7 @@
 **Contribution Number:** [1] 
 **Student:** Adhip Rijal 
 **Issue:** https://github.com/Digital-Life-Repository-Standard/DLRS/issues/5  
-**Status:** Phase II Complete
+**Status:** Phase III Complete
 
 ---
 
@@ -131,9 +131,21 @@ Using UMPIRE framework (adapted):
 
 ## Implementation Notes
 
-### Week [X] Progress
+### Week [3] Progress
 
-[What you built this week, challenges faced, decisions made]
+Built four Mermaid diagrams covering all categories in Issue #5. Primary challenge was that source documentation was spread across three long spec files with no existing diagram references to build from. Diagram content was derived directly from LIFE_FILE_STANDARD.md §2 and §5, LIFE_RUNTIME_STANDARD.md Part B §B.1, COLLECTION_STANDARD.md §0 and §6, and the README sensitivity level definitions. Decided to use flowchart TD for hierarchical diagrams (repository structure, sensitivity levels) and flowchart LR for sequential pipelines (data flow, withdrawal lifecycle) to match the existing pattern in docs/architecture.md.
+Code Changes:
+Files modified:
+
+docs/diagrams/repository-structure.md (new)
+docs/diagrams/data-flow.md (new)
+docs/diagrams/consent-withdrawal.md (new)
+docs/diagrams/privacy-boundaries.md (new)
+docs/architecture.md (added links to diagrams directory)
+README.en.md (added Visual Diagrams entry in documentation section)
+
+Key commits: 60386e9
+Approach decisions: Used Mermaid format exclusively to match the one existing diagram in docs/architecture.md. Kept each diagram in its own file rather than combining them so individual diagrams can be linked from specific documentation pages independently.
 
 ### Week [Y] Progress
 
@@ -149,15 +161,20 @@ Using UMPIRE framework (adapted):
 
 ## Pull Request
 
-**PR Link:** [GitHub PR URL when submitted]
+**PR Link:** [[GitHub PR URL when submitted]](https://github.com/Digital-Life-Repository-Standard/DLRS/pull/129)
 
-**PR Description:** [Draft or final PR description - much of the content above can be adapted]
+**PR Description:** Closes #5
+
+Four Mermaid diagrams in a new docs/diagrams/ directory covering
+repository structure, data flow, consent/withdrawal process, and
+privacy boundaries. Updates docs/architecture.md and README.en.md
+to link to the new diagrams.
 
 **Maintainer Feedback:**
 - [Date]: [Summary of feedback received]
 - [Date]: [How you addressed it]
 
-**Status:** [Awaiting review / Iterating / Approved / Merged]
+**Status:** Awaiting Review [Awaiting review / Iterating / Approved / Merged]
 
 ---
 
@@ -165,20 +182,19 @@ Using UMPIRE framework (adapted):
 
 ### Technical Skills Gained
 
-[What you learned technically]
+Reading and navigating a large unfamiliar codebase to extract diagram content from spec documents. Understanding Mermaid flowchart syntax differences between TD and LR layouts. Learning how CI workflows are structured and which checks are blocking versus advisory.
 
 ### Challenges Overcome
 
-[What was hard and how you solved it]
+docs/repo-directory-map.md was in Chinese and too thin to use as a source — had to read the actual spec files directly. README.md contains both Chinese and English in one file, which caused an initial edit to the wrong section that had to be reverted before committing.
 
 ### What I'd Do Differently Next Time
 
-[Reflection on your process]
-
+Check which README file is the English version before editing. Run grep to locate the exact line first rather than assuming file structure.
 ---
 
 ## Resources Used
-
+- Used CLaude
 - [Link to helpful documentation]
 - [Tutorial or Stack Overflow post that helped]
 - [GitHub issues or discussions that helped]
