@@ -113,19 +113,16 @@ Using UMPIRE framework (adapted):
 ## Testing Strategy
 
 ### Unit Tests
+I didnt implement unit test this time as I was only adding visual representations, if i had to i would add tests like checking whether there is alt text text with diagrams and whether diagrams are consistent or not.
 
-- [ ] Test case 1: [Description]
-- [ ] Test case 2: [Description]
-- [ ] Test case 3: [Description]
 
 ### Integration Tests
+No integration tests required for this
 
-- [ ] Integration scenario 1
-- [ ] Integration scenario 2
 
 ### Manual Testing
 
-[What you tested manually and results]
+I looked over the diagrams to see that they had consistent formatting and each came with alt text which was what i needed to make sure.
 
 ---
 
