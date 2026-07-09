@@ -174,7 +174,7 @@ to link to the new diagrams.
 - [Date]: [Summary of feedback received]
 - [Date]: [How you addressed it]
 
-**Status:** Awaiting Review [Awaiting review / Iterating / Approved / Merged]
+**Status:** **Merged**
 
 ---
 
@@ -195,6 +195,4 @@ Check which README file is the English version before editing. Run grep to locat
 
 ## Resources Used
 - Used CLaude
-- [Link to helpful documentation]
-- [Tutorial or Stack Overflow post that helped]
-- [GitHub issues or discussions that helped]
+
